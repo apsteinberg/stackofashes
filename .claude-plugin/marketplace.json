@@ -1,0 +1,34 @@
+{
+  "name": "stackofashes",
+  "owner": {
+    "name": "Asher Preska Steinberg"
+  },
+  "metadata": {
+    "description": "Agent skills for computational biology: data exploration, figures, pipeline releases and agent handoffs."
+  },
+  "plugins": [
+    {
+      "name": "stackofashes",
+      "source": "./",
+      "description": "Asher's own and adapted skills, plus six from Matt Pocock and Cursor's pstack.",
+      "strict": false,
+      "skills": [
+        "./skills/scientific-eda",
+        "./skills/cohort-check",
+        "./skills/manuscript-figures",
+        "./skills/collaborator-reply",
+        "./skills/weekly-lab-sync",
+        "./skills/nf-release",
+        "./skills/handoff",
+        "./skills/interrogate",
+        "./skills/stackofashes",
+        "./vendor/mattpocock-skills/skills/productivity/grilling",
+        "./vendor/mattpocock-skills/skills/productivity/grill-me",
+        "./vendor/mattpocock-skills/skills/engineering/diagnosing-bugs",
+        "./vendor/mattpocock-skills/skills/engineering/research",
+        "./vendor/cursor-plugins/pstack/skills/bro",
+        "./vendor/cursor-plugins/pstack/skills/unslop"
+      ]
+    }
+  ]
+}
