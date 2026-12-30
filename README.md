@@ -1,6 +1,6 @@
 # stackofashes
 
-Agent skills I use for computational biology: exploring data, making figures, releasing Nextflow pipelines, and handing work between agents. I am Asher, so this is Ash's stack, and it is built on the ashes of my old skills repo.
+Agent skills I use for computational biology: exploring data, making figures, releasing Nextflow pipelines, and handing work between agents.
 
 ## Install
 
